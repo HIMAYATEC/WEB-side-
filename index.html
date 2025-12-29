@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HIMAYA | Dubai's Premier Security & IT Solutions</title>
+    <meta name="description"
+        content="HIMAYA - Dubai’s leading provider of SIRA-approved CCTV, Enterprise Networking, and 24/7 IT Support. We build the infrastructure that keeps your business moving.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <!-- Placeholder for FontAwesome, might need to use a CDN if this one is specific -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Top Bar / Ticker -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="ticker-wrap">
+                <div class="ticker">
+                    <div class="ticker-item"><i class="fa-solid fa-shield-halved text-gold"></i> HIMAYA has helped 42
+                        businesses pass SIRA inspections this month. Is your business next?</div>
+                    <div class="ticker-item"><i class="fa-solid fa-check-circle text-gold"></i> Current SIRA
+                        Regulations:
+                        2025 Compliant</div>
+                </div>
+            </div>
+            <div class="top-contact hidden-mobile">
+                <a href="tel:+971551897671"><i class="fa-solid fa-phone"></i> +971 55 189 7671</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <img src="himaya_logo.jpg" alt="HIMAYA Logo">
+                <span class="logo-text">HIMAYA<span class="logo-dot">.</span></span>
+            </a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#amc">AMC Plans</a></li>
+                    <li><a href="#" class="lang-switch">AR | EN</a></li>
+                    <li><a href="#contact" class="btn-primary">Get a Quote</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <canvas id="hero-canvas"></canvas>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content hidden">
+            <span class="hero-tag">SIRA APPROVED &bull; TRUSTED EXPERTS</span>
+            <h1>SIRA Compliance isn't a hurdle—<br> <span class="text-gold">it’s our specialty.</span></h1>
+            <p>Where Dubai’s Innovation Meets HIMAYA’s Protection. We build the infrastructure that keeps your business
+                beating.</p>
+            <div class="hero-buttons">
+                <a href="#services" class="btn-primary">Our Solutions</a>
+                <a href="#contact" class="btn-outline">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about hidden">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>About HIMAYA</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="lead">Based in Dubai, <strong class="text-gold">HIMAYA</strong> (meaning Protection) is a
+                        premier technology solutions provider.</p>
+                    <p>In a city built on innovation, we understand that downtime is not an option. We specialize in
+                        designing robust IT infrastructures and high-definition security ecosystems. Our team of
+                        SIRA-certified engineers ensures every installation meets the strict legal standards of the UAE
+                        while delivering the elite performance your business demands.</p>
+                    <div class="stats-row">
+                        <div class="stat-item">
+                            <h3>100%</h3>
+                            <p>SIRA Compliant</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>24/7</h3>
+                            <p>Support Available</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>4hr</h3>
+                            <p>Critical Response</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services hidden">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Our Core Services</h2>
+                <p>Technical Excellence. Legal Compliance. Unmatched Performance.</p>
+                <div class="divider"></div>
+            </div>
+
+            <div class="services-grid">
+                <!-- CCTV -->
+                <div class="service-card">
+                    <div class="service-img-wrapper">
+                        <img src="service_cctv_security.png" alt="SIRA Compliant CCTV">
+                    </div>
+                    <div class="service-content">
+                        <h3><i class="fa-solid fa-camera-cctv text-gold"></i> SIRA-Compliant CCTV</h3>
+                        <p class="service-desc">Total compliance with Dubai Security Industry Regulatory Agency (SIRA)
+                            standards.</p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check"></i> IP Surveillance (31/90 day retention)</li>
+                            <li><i class="fa-solid fa-check"></i> VideoGuard Integration (Dubai Police)</li>
+                            <li><i class="fa-solid fa-check"></i> Monthly Health Checks</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Networking -->
+                <div class="service-card">
+                    <div class="service-img-wrapper">
+                        <img src="service_networking_cabling.png" alt="Networking Solutions">
+                    </div>
+                    <div class="service-content">
+                        <h3><i class="fa-solid fa-network-wired text-gold"></i> Networking & Layout</h3>
+                        <p class="service-desc">The nervous system of your business. Robust structured cabling and
+                            wireless solutions.</p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check"></i> Cat6/Cat6A and Fiber Optics</li>
+                            <li><i class="fa-solid fa-check"></i> WiFi 6 High-Density Solutions</li>
+                            <li><i class="fa-solid fa-check"></i> Firewall & Secure VPNs</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- IT Support -->
+                <div class="service-card">
+                    <div class="service-img-wrapper">
+                        <img src="service_it_support.png" alt="IT Support">
+                    </div>
+                    <div class="service-content">
+                        <h3><i class="fa-solid fa-headset text-gold"></i> IT Support & Managed Services</h3>
+                        <p class="service-desc">Your dedicated IT department, available when you need us.</p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check"></i> Annual Maintenance Contracts (AMC)</li>
+                            <li><i class="fa-solid fa-check"></i> Server Management & Cloud Migration</li>
+                            <li><i class="fa-solid fa-check"></i> Data Backup & Recovery</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Why Us Section / Shield Animation -->
+    <section class="why-us hidden">
+        <div class="container">
+            <div class="white-us-grid">
+                <div class="shield-anim-container">
+                    <div class="shield-assembly">
+                        <i class="fa-solid fa-shield-halved main-shield"></i>
+                        <div class="shield-ring ring-1"></div>
+                        <div class="shield-ring ring-2"></div>
+                        <div class="shield-part part-top"><i class="fa-solid fa-lock"></i></div>
+                        <div class="shield-part part-left"><i class="fa-solid fa-network-wired"></i></div>
+                        <div class="shield-part part-right"><i class="fa-solid fa-user-shield"></i></div>
+                    </div>
+                </div>
+                <div class="why-us-content">
+                    <h2>Why Dubai Trusts <span class="text-gold">HIMAYA</span></h2>
+                    <div class="glass-box skew-box">
+                        <h3><i class="fa-solid fa-rocket text-gold"></i> Rapid Implementation</h3>
+                        <p>We don't just install; we deploy. Systems live in record time.</p>
+                    </div>
+                    <div class="glass-box skew-box">
+                        <h3><i class="fa-solid fa-gavel text-gold"></i> 100% SIRA Compliance</h3>
+                        <p>Avoid fines. We navigate the regulations so you don't have to.</p>
+                    </div>
+                    <div class="glass-box skew-box">
+                        <h3><i class="fa-solid fa-headset text-gold"></i> The "Night Watch"</h3>
+                        <p>Our support never sleeps. 24/7 monitoring for your peace of mind.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    </section>
+
+    <!-- Case Studies / Reels -->
+    <section class="case-studies hidden">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Field Success Stories</h2>
+                <p>See our SIRA-certified engineers in action.</p>
+                <div class="divider"></div>
+            </div>
+            <div class="reels-grid">
+                <!-- Reel 1 -->
+                <div class="reel-card">
+                    <div class="reel-content">
+                        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+                        <div class="reel-info">
+                            <h4>Logistics Hub</h4>
+                            <p>Rack Organization</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Reel 2 -->
+                <div class="reel-card second">
+                    <div class="reel-content">
+                        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+                        <div class="reel-info">
+                            <h4>Palm Jumeirah</h4>
+                            <p>4K Camera Install</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Reel 3 -->
+                <div class="reel-card third">
+                    <div class="reel-content">
+                        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+                        <div class="reel-info">
+                            <h4>Business Bay</h4>
+                            <p>Biometric Access</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-2">
+                <a href="#contact" class="btn-outline">View Full Portfolio</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- AMC Tiers -->
+    <section id="amc" class="amc-section hidden">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Annual Maintenance Contracts</h2>
+                <p>Choose the tier that fits your business tempo.</p>
+                <div class="divider"></div>
+            </div>
+
+            <div class="pricing-table">
+                <div class="pricing-card bronze">
+                    <div class="pricing-header">
+                        <h3>Bronze</h3>
+                        <p class="price-sub">Essential Coverage</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><strong>Response Time:</strong> 24 Hours</li>
+                        <li><strong>On-site Visits:</strong> 1 / Month</li>
+                        <li><strong>SIRA Audit Prep:</strong> Included</li>
+                        <li><strong>Remote Support:</strong> Business Hours</li>
+                    </ul>
+                    <a href="#contact" class="btn-tier">Select Plan</a>
+                </div>
+
+                <div class="pricing-card silver">
+                    <div class="pricing-header">
+                        <h3>Silver</h3>
+                        <p class="price-sub">Standard Business</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><strong>Response Time:</strong> 8 Hours</li>
+                        <li><strong>On-site Visits:</strong> 2 / Month</li>
+                        <li><strong>SIRA Audit Prep:</strong> Included</li>
+                        <li><strong>Remote Support:</strong> 24/7 Phone</li>
+                    </ul>
+                    <a href="#contact" class="btn-tier">Select Plan</a>
+                </div>
+
+                <div class="pricing-card gold popular">
+                    <div class="popular-tag">MOST POPULAR</div>
+                    <div class="pricing-header">
+                        <h3>Gold</h3>
+                        <p class="price-sub">Premium Critical Care</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><strong>Response Time:</strong> 4 Hours (Critical)</li>
+                        <li><strong>On-site Visits:</strong> Unlimited</li>
+                        <li><strong>SIRA Audit Prep:</strong> Priority Assistance</li>
+                        <li><strong>Remote Support:</strong> 24/7 Dedicated</li>
+                    </ul>
+                    <a href="#contact" class="btn-tier btn-gold">Select Plan</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Five Point Guarantee -->
+    <section class="guarantee hidden">
+        <div class="container">
+            <div class="section-header text-center light-text">
+                <h2>The HIMAYA 5-Point Guarantee</h2>
+                <div class="divider gold-divider"></div>
+            </div>
+            <div class="guarantee-grid">
+                <div class="g-item">
+                    <i class="fa-solid fa-certificate"></i>
+                    <h4>Certified Engineering</h4>
+                    <p>Every technician is SIRA or Microsoft/Cisco certified.</p>
+                </div>
+                <div class="g-item">
+                    <i class="fa-solid fa-medal"></i>
+                    <h4>Genuine Hardware</h4>
+                    <p>100% authentic products from authorized UAE distributors.</p>
+                </div>
+                <div class="g-item">
+                    <i class="fa-solid fa-bolt"></i>
+                    <h4>Rapid Response</h4>
+                    <p>On-site support within 4 hours for critical Gold-tier issues.</p>
+                </div>
+                <div class="g-item">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <h4>Compliance Warranty</h4>
+                    <p>We guarantee your CCTV system will pass SIRA inspections.</p>
+                </div>
+                <div class="g-item">
+                    <i class="fa-solid fa-clipboard-check"></i>
+                    <h4>Clean Execution</h4>
+                    <p>Professional labeling, cable management, and "As-Built" documentation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contact" class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>HIMAYA.</h3>
+                <p>Empowering connectivity, securing the future. Dubai's trusted technology partner.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Contact</h3>
+                <ul class="contact-list">
+                    <li><i class="fa-solid fa-location-dot"></i> Dubai, United Arab Emirates</li>
+                    <li><i class="fa-solid fa-phone"></i> +971 55 189 7671</li>
+                    <li><i class="fa-solid fa-envelope"></i> himaya24.7@outlook.com</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Compliance</h3>
+                <p>SIRA Certified | TRN: 100xxxxx</p>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2025 HIMAYA Technologies. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/971551897671?text=Marhaba!%20%F0%9F%9B%A1%EF%B8%8F%20Thank%20you%20for%20contacting%20HIMAYA%20Tech%20%26%20Security.%0A%0AWe%20have%20received%20your%20request%20for%20a%20%5BFree%20Site%20Audit%20%2F%20Quote%5D.%20Our%20lead%20engineer%20is%20currently%20reviewing%20your%20details.%0A%0AWhile%20you%20wait%2C%20could%20you%20please%20tell%20us%3A%0A-%20Is%20this%20for%20a%20new%20installation%20or%20maintenance%20(AMC)%3F%0A-%20Is%20your%20facility%20located%20in%20a%20Free%20Zone%20or%20Mainland%20Dubai%3F%0A%0AWe%20will%20respond%20with%20a%20booking%20time%20within%2015%20minutes.%0A%0ASecuring%20your%20future%2C%20today.%0AHIMAYA%20Team"
+        class="whatsapp-float" target="_blank" title="Chat with us">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- SIRA Audit Pop-up -->
+    <div id="audit-popup" class="popup-overlay">
+        <div class="popup-content">
+            <button id="close-popup" class="close-btn">&times;</button>
+            <div class="popup-header">
+                <i class="fa-solid fa-shield-virus text-gold popup-icon"></i>
+                <h3>Free SIRA Safety Review</h3>
+            </div>
+            <p>90% of security failures happen due to outdated firmware. Is your system compliant?</p>
+            <form class="popup-form">
+                <input type="text" placeholder="Business Name" required>
+                <input type="tel" placeholder="Mobile Number" required>
+                <button type="submit" class="btn-primary block-btn">Book Free Audit</button>
+            </form>
+            <p class="popup-footer">Limited slots available for this month.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
